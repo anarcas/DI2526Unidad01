@@ -4,8 +4,9 @@
  */
 
 /**
- *
- * @author anaranjo
+ * Clase JFrame
+ * 
+ * @author Antonio Naranjo 
  */
 public class NewJFrame extends javax.swing.JFrame {
 
